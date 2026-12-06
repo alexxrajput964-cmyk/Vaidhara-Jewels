@@ -1,0 +1,4 @@
+- [ ] Build a Cloud-backed Vaidhara Jewels storefront and admin workflows without Shopify, using the requested WhatsApp order flow.
+- [ ] Add the provided owner/contact details, INR pricing, generated jewellery imagery, and an admin field for adding a Meesho link later.
+- [ ] Check the best payment option for this jewellery shop and wait for owner approval before enabling it.
+- [ ] Add app-specific page metadata, verify the main order flow, check preview diagnostics, and commit the finished changes.
